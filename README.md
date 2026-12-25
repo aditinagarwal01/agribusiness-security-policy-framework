@@ -23,6 +23,8 @@ Agribusinesses face challenges such as seasonal workforces, poor rural connectiv
 - Compliance checklist
 - Implementation roadmap
 - Appendices with severity levels, forms, glossary and references
+- Implementation plan with owners, timelines and completion measures
+- Three worked incident scenarios
 
 ## Standards and laws referenced
 
